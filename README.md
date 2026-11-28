@@ -1,37 +1,16 @@
-- ## Hi! Devs. ☕
+# Jairo Torres
 
-Analista e Desenvolvedor de Sistemas | 
-Fullstack (+back -front) | 
-Desenvolvimento Web / I.A.
-Estagiário de Desenvolvimento de Software!
-<div>
-  
-<a href="https://github.com/ojairotorres">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ojairotorres&show_icons=true&theme=dark&include_all_commits=true"/>
-</div>
+### Software Developer | Cybersecurity | GRC & Compliance
 
-<div style="display: inline_block"><br>
+Analista e Desenvolvedor de Sistemas, com experiência em desenvolvimento de aplicações web e soluções corporativas.
 
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quarkus/quarkus-plain-wordmark.svg" />  
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" />
-<img align="center" alt="Phyton" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" />         
-</div>
+Tenho interesse na interseção entre **tecnologia, segurança da informação e governança**, unindo desenvolvimento de software, proteção de dados, gestão de riscos e compliance.
 
-  ##
-  
-<div>
-  <a href="https://www.linkedin.com/in/jairo-torres-380575238/"  target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.instagram.com/invites/contact/?i=1a47b3ewsecyc&utm_content=yjbk1v"  target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  
-  
-</div>
+**Áreas de atuação e interesse:**
+- 💻 Desenvolvimento de Software — Java, Quarkus, Angular e APIs REST.
+- 🔐 Cybersecurity — Segurança da informação e gestão de vulnerabilidades.
+- 🛡️ GRC & Compliance — Governança, gestão de riscos e ISO 27001.
+
+**Certificações:**
+- Microsoft SC-900
+- ISO/IEC 27001 Foundation — IBSEC
